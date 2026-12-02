@@ -17,9 +17,9 @@
 ## :jigsaw: Featured work
 - :car: **[TheCarBlock](https://thecarblock.com/)**: dealer marketplace with Stripe escrow payments and Ship.Cars API integration
 - :mortar_board: **[Admittedly](https://admittedly.co/)**: college admissions counseling platform with scheduling and CRM built in
-- :robot: **[TrueClaim.ai](https://www.trueclaim.ai/)**: AI collision estimating platform that builds complete repair plans and captures overlooked billable operations
-- :sunny: **[JK Financial](https://www.jkrenewables.com/)**: commercial solar finance workspace with cash-flow and savings analysis, document management and SignNow digital signatures
-- :brain: **[Brainio](https://brainio.com/)**: Markdown notepad that turns notes into visual mind maps and connects related ideas
+- :robot: **[TrueClaim.ai](https://www.trueclaim.ai/)**: AI-assisted collision estimating tool that flags missing billable operations in repair plans
+- :sunny: **[JK Financial](https://app.jk.financial/)**: commercial solar finance workspace with cash-flow analysis, project tracking, document management and SignNow digital signatures
+- :brain: **[Brainio](https://brainio.com/)**: Markdown notepad that turns notes into an interactive mind map
 - :point_right: [See how they were built](https://ammadfareed.com/#projects)
 
 ## :mailbox_with_mail: Let's build something
